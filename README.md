@@ -4,8 +4,8 @@ Run the following commands from the root of this repository for day `n`:
 
 ```bash
 # Tests
-go test ./day{{n}
+go test ./day{{n}}
 
 # Final solution
-go run ./day{{n}
+go run ./day{{n}}
 ```
